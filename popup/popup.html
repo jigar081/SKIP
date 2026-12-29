@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skip</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <img class="logo" src="../icons/icon128.png" alt="" width="48" height="48" />
+        <div class="title">
+          <h1>Skip</h1>
+          <p>YouTube ads</p>
+        </div>
+        <p id="status" class="status">Checking</p>
+      </header>
+
+      <section class="meter" aria-live="polite">
+        <p class="label">Ads skipped</p>
+        <p id="total" class="total">0</p>
+        <p id="today" class="today">0 today</p>
+      </section>
+
+      <label class="toggle">
+        <span class="copy">
+          <strong id="toggle-label">Auto-skip</strong>
+          <small id="toggle-detail">Checking…</small>
+        </span>
+        <input id="enabled" type="checkbox" />
+        <span class="track" aria-hidden="true"></span>
+      </label>
+
+      <p id="error" class="error" hidden></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
